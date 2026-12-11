@@ -22,6 +22,18 @@ Plataforma educativa interactiva que combina programación real en el navegador,
 
 [Conoce el proyecto Felipe Códex](https://github.com/Felipecanss/felipe-codex) · Documentación pública; código de la aplicación en repositorio privado mientras se revisa el control de acceso.
 
+## Portafolio de ingeniería y tecnología | Engineering & technology portfolio
+
+| Proyecto / Project | Aplicación / Application | Estado / Status |
+|---|---|---|
+| [Industria 4.0](projects/industry-4-ai-workshop.md) | IA, analítica y automatización para la alta gerencia / AI and analytics for management | Recurso interactivo; documentación pública |
+| [Ruta Bogotá–Cartagena](projects/logistics-learning-simulator.md) | Simulación logística y evaluación gamificada / Gamified logistics simulation | Recurso interactivo; documentación pública |
+| [Círculos de aprendizaje](projects/academic-learning-circles.md) | Articulación curricular y mejora continua / Curriculum alignment and continuous improvement | Propuesta metodológica |
+
+**Enfoque técnico / Technical focus:** interfaces web responsivas, JavaScript, HTML5, CSS3, simulación de escenarios, evaluación formativa y visualización interactiva.
+
+**Protección intelectual / Intellectual property:** la documentación es pública; los originales y bancos de preguntas no se publican en este perfil. La disponibilidad de demostraciones y el cifrado de los originales se gestionan por separado.
+
 ## Líneas de desarrollo e investigación
 
 | Área | Enfoque |
